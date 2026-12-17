@@ -89,8 +89,6 @@ Three promotional periods were compared with similar periods immediately before 
 
 Demand was highly responsive to the price reductions because all three absolute elasticity results were greater than 1. However, the additional sales volume did not recover the margin lost through discounting. Every selected promotion recorded a gross loss.
 
-The query used to classify the before-and-during periods is available in [`sql/02_promotion_period_comparison.sql`](sql/02_promotion_period_comparison.sql).
-
 ## Dashboard previews
 
 ### Power BI executive dashboard
