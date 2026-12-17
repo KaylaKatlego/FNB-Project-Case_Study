@@ -95,19 +95,19 @@ The query used to classify the before-and-during periods is available in [`sql/0
 
 ### Power BI executive dashboard
 
-![Power BI executive dashboard](assets/power-bi-dashboard.png)
+![Power BI executive dashboard](Assets/power-bi-dashboard.png)
 
 ### Looker Studio sales dashboard
 
-![Looker Studio dashboard](assets/looker-studio-dashboard.png)
+![Looker Studio dashboard](Assets/looker-studio-dashboard.png)
 
 ### Databricks promotion dashboard
 
-![Databricks promotion dashboard](assets/databricks-dashboard.png)
+![Databricks promotion dashboard](Assets/databricks-dashboard.png)
 
 ### Excel pivot dashboard
 
-![Excel executive dashboard](assets/excel-dashboard.png)
+![Excel executive dashboard](Assets/excel-dashboard.png)
 
 ## Recommendation
 
